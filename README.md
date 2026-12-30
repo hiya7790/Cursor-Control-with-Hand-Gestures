@@ -36,8 +36,8 @@ gesturecontrol_for_mouse/
 ## Installation
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/yourusername/gesturecontrol_for_mouse.git
-cd gesturecontrol_for_mouse
+git clone https://github.com/hiya7790/Cursor-Control-with-Hand-Gestures.git
+cd Cursor-Control-with-Hand-Gestures
 ```
 ### 2. Create virtual environment
 ```bash
